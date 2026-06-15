@@ -1,0 +1,7 @@
+services:
+
+  api:
+    volumes:
+      - ./src:/app/src
+
+    command: python src/main.py
